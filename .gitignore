@@ -1,0 +1,34 @@
+# PyCharm / IDE settings
+.idea/
+.vscode/
+
+# Claude Code local settings
+.claude/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter auto-saves
+.ipynb_checkpoints/
+
+# Datasets (too big for GitHub, download them again from the source)
+CNN/plant-village/data/
+*.zip
+
+# Saved models (the notebooks recreate them)
+*.pkl
+*.pt
+*.pth
+*.h5
+*.keras
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
